@@ -56,3 +56,10 @@
 .legal h2{margin:28px 0 10px;font-size:clamp(20px,4vw,26px);letter-spacing:-.4px}
 .legal address{font-style:normal}
 .legal a{text-decoration:underline;text-underline-offset:3px}
+.hours{align-items:center}
+.hours dl{margin:0;border-top:1px solid var(--line)}
+.hours dl div{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.hours dd{margin:0;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:800px){.hours{grid-template-columns:1fr;gap:24px}}
+@media(max-width:360px){.hours dl{font-size:14px}}
+@media(min-width:601px) and (max-width:660px){.site-header .nav{gap:12px}.main-nav{gap:10px}.nav-cta{padding-inline:10px}}
