@@ -20,3 +20,7 @@
   .nav .navbtn{flex-shrink:0;font-size:13px}
 }
 .footer-disclaimer{margin-block:0;padding-top:18px;font-size:13px}
+.imprint{max-width:760px}
+.imprint h2{margin:28px 0 10px;font-size:clamp(20px,4vw,26px);letter-spacing:-.4px}
+.imprint address{font-style:normal}
+.imprint a{text-decoration:underline;text-underline-offset:3px}
