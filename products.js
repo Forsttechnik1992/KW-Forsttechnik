@@ -125,7 +125,12 @@ const PRODUCTS = [
     "price": 4700,
     "priceLabel": "",
     "url": "https://www.kleinanzeigen.de/s-anzeige/faellgreifer-baumschere-fg27-fuer-bagger-etc-/3046239366-276-8179",
-    "direct": true
+    "direct": true,
+    "images": [
+      "images/fg27-01.webp",
+      "images/fg27-02.webp",
+      "images/fg27-03.webp"
+    ]
   },
   {
     "category": 5,
