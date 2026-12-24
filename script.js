@@ -118,7 +118,7 @@ document.getElementById('reset-filter').addEventListener('click', () => {
   max.value = '';
   sort.value = 'default';
   document.querySelectorAll('[data-category]').forEach(category => {
-    category.open = category.dataset.category === '0';
+    category.open = false;
   });
   renderCatalog();
 });
