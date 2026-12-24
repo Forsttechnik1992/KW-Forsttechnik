@@ -134,3 +134,7 @@ a[href^="https://www.kleinanzeigen.de/"]:is(:hover,:focus-visible){
   background-color:var(--ka-ink);
   border-color:var(--ka-green);
 }
+
+.hero .eyebrow{display:flex;align-items:center;text-transform:uppercase;text-wrap:balance;letter-spacing:clamp(1px,.35vw,2px)}
+.hero .eyebrow span{flex:none}
+.hero h1{color:#fff;font-size:min(10.4vw,clamp(48px,7vw,82px));max-width:9em;text-wrap:balance;overflow-wrap:anywhere}
