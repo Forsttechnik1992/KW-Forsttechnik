@@ -114,3 +114,23 @@
   .festnav .brand img{max-width:62px}
   .festnav .menu-toggle{padding:0 2px}
 }
+
+/* Kleinanzeigen – Profil und Einzelanzeigen */
+:root{--ka-green:#b5e941;--ka-ink:#1d4b00}
+.ka-name{color:var(--ka-ink);font-weight:700}
+a[href^="https://www.kleinanzeigen.de/"]{
+  color:var(--ka-ink);
+  background-color:var(--ka-green);
+  border-color:var(--ka-green);
+}
+a[href^="https://www.kleinanzeigen.de/"]:not(.button){
+  display:inline-block;
+  padding:7px 12px;
+  max-width:100%;
+  white-space:normal;
+}
+a[href^="https://www.kleinanzeigen.de/"]:is(:hover,:focus-visible){
+  color:var(--ka-green);
+  background-color:var(--ka-ink);
+  border-color:var(--ka-green);
+}
