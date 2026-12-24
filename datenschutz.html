@@ -2,13 +2,13 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://gateway.umami.is/api/send; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <script src="frame-guard.js"></script>
   <link rel="icon" href="logo.png" type="image/png">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Datenschutzerklärung | KW-Forsttechnik</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=statistik-1">
 </head>
 <body>
   <header class="site-header">
@@ -39,8 +39,15 @@
     <p>GitHub protokolliert IP-Adressen zu Sicherheitszwecken auch dann, wenn du dort kein Konto hast. Wir führen keine eigenen Zugriffsprotokolle. GitHub richtet die Speicherdauer nach dem Verarbeitungszweck und gesetzlichen Pflichten aus. Eine feste Frist für IP-Adressen nennt GitHub in den <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" hreflang="en">Hinweisen zu GitHub Pages</a> nicht.</p>
 
     <h2>Suche, Bilder und Cookies</h2>
-    <p>Suche, Preisfilter und Sortierung laufen in deinem Browser. Deine Eingaben werden dabei nicht an uns gesendet. Beim Öffnen einer Galerie lädt dein Browser zusätzliche Bilder von dieser Website. Auch die Schriften und das Hintergrundbild liegen auf unserem Webspace.</p>
-    <p>Wir setzen auf dieser Website keine eigenen Cookies, Analysewerkzeuge oder Werbetracker ein. Wir erstellen keine Nutzerprofile und treffen keine automatisierten Entscheidungen über dich.</p>
+    <p>Suche, Preisfilter und Sortierung laufen in deinem Browser. Der vollständige Inhalt der Such- und Preisfelder wird nicht automatisch übermittelt. Beim Öffnen einer Galerie lädt dein Browser zusätzliche Bilder von dieser Website. Auch die Schriften und das Hintergrundbild liegen auf unserem Webspace.</p>
+    <p>Wir setzen keine Werbetracker und keine eigenen Cookies ein. Wir treffen keine automatisierten Entscheidungen über dich.</p>
+
+    <h2 id="statistik">Freiwillige Besucherstatistik</h2>
+    <p>Wenn du „Erlauben“ auswählst, nutzen wir Umami Cloud, um zu erfahren, welche Angebote gefragt sind und wie unsere Website genutzt wird. Du kannst die Website auch ohne Statistik vollständig nutzen. Über „Statistik-Einstellungen“ am Seitenende kannst du mit „Widerrufen“ deine Einwilligung jederzeit für die Zukunft zurücknehmen. Die bisherige Verarbeitung bleibt rechtmäßig.</p>
+    <p>Erst nach deiner Zustimmung senden wir Seitenaufrufe und ausgewählte Aktionen an Umami Software, Inc., San Francisco, USA. Dazu zählen das Öffnen von Kategorien und Produktdetails, Klicks auf Produktbilder, Anzeigen, Kontaktmöglichkeiten, Routenplanung und Öffnungszeiten sowie der jeweilige Artikelname und die Kategorie. Für die Suche zählen wir nur festgelegte Produktbegriffe oder „Sonstige“. Nachrichteninhalte und freie Suchtexte senden wir nicht.</p>
+    <p>Umami verarbeitet dabei technische Daten wie IP-Adresse, Browser, Gerät, Bildschirmauflösung, Sprache, Zeitpunkt, aufgerufene Seite und gegebenenfalls die Herkunftswebsite ohne Pfad oder Suchparameter. Daraus können unter anderem Besuche, ungefähre Region und Nutzungsdauer abgeleitet werden. Im Hobby-Tarif werden Analysedaten sechs Monate aufbewahrt.</p>
+    <p>Rechtsgrundlagen für die freiwillige Statistik sind Art. 6 Abs. 1 Buchst. a DSGVO und § 25 Abs. 1 TDDDG. Um deine Wahl zu beachten, speichern wir nur die Entscheidung und das Ablaufdatum für 180 Tage im lokalen Browserspeicher (§ 25 Abs. 2 Nr. 2 TDDDG, Art. 6 Abs. 1 Buchst. f DSGVO). Wenn du den Browserspeicher löschst, fragen wir erneut.</p>
+    <p>Umami verarbeitet die Daten in unserem Auftrag. Für Übermittlungen in die USA sieht der <a href="https://umami.is/dpa" hreflang="en">Vertrag zur Auftragsverarbeitung</a> insbesondere EU-Standardvertragsklauseln vor (Art. 46 DSGVO). Weitere Angaben findest du in den <a href="https://umami.is/privacy" hreflang="en">Datenschutzhinweisen von Umami</a>.</p>
 
     <h2>Kontakt per E-Mail, Telefon und WhatsApp</h2>
     <p>„Produkt anfragen“ öffnet dein E-Mail-Programm mit einem vorbereiteten Betreff. Erst wenn du die Nachricht abschickst, erreicht sie uns. Der Telefonlink öffnet die Anruffunktion deines Geräts.</p>
@@ -71,5 +78,6 @@
       <a href="impressum.html">Impressum</a>
     </div>
   </footer>
+<script src="statistik.js"></script>
 </body>
 </html>
