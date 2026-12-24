@@ -76,18 +76,16 @@
 .festgruss svg{width:98px;height:auto;flex:none}
 .festgruss p{margin:0;color:#194934;font-size:13px;font-weight:600;line-height:1.28;max-width:245px;text-wrap:balance}
 .festgruss strong{color:#a41e31;font-weight:800}
-@media(prefers-reduced-motion:no-preference){
-  .flackern{animation:kerzenlicht 1.34s ease-in-out infinite alternate}
-  .flackern.zwei{animation-duration:1.06s;animation-delay:-.65s}
-  .flackern.drei{animation-duration:1.51s;animation-delay:-1s}
-  .flackern.vier{animation-duration:1.19s;animation-delay:-.35s}
-  @keyframes kerzenlicht{
-    0%,100%{transform:rotate(-5deg) scale(.98,1.04)}
-    23%{transform:rotate(6deg) scale(1.05,.89)}
-    46%{transform:rotate(-2deg) scale(.96,1.08)}
-    67%{transform:rotate(4deg) scale(1,.95)}
-    84%{transform:rotate(-7deg) scale(1.04,.92)}
-  }
+.flackern{animation:kerzenlicht 1.34s ease-in-out infinite alternate}
+.flackern.zwei{animation-duration:1.06s;animation-delay:-.65s}
+.flackern.drei{animation-duration:1.51s;animation-delay:-1s}
+.flackern.vier{animation-duration:1.19s;animation-delay:-.35s}
+@keyframes kerzenlicht{
+  0%,100%{transform:rotate(-5deg) scale(.98,1.04)}
+  23%{transform:rotate(6deg) scale(1.05,.89)}
+  46%{transform:rotate(-2deg) scale(.96,1.08)}
+  67%{transform:rotate(4deg) scale(1,.95)}
+  84%{transform:rotate(-7deg) scale(1.04,.92)}
 }
 @media(min-width:701px) and (max-width:1199px){
   .festnav .main-nav{gap:14px;font-size:12px}
