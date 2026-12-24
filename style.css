@@ -57,6 +57,7 @@
 .legal address{font-style:normal}
 .legal a{text-decoration:underline;text-underline-offset:3px}
 .hours{align-items:center}
+.hours .intro-text{margin:16px 0 0}
 .hours dl{margin:0;border-top:1px solid var(--line)}
 .hours dl div{display:grid;grid-template-columns:8em 1fr;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
 .hours dd{margin:0;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
